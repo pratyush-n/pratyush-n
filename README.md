@@ -30,7 +30,7 @@
 
 <div align="center">
   <a href="https://pratyush-n.github.io/#vault">
-    <img src="./assets/telemetry_strip.svg" alt="Verified Engineering Metrics: 0.0% Hallucinated Citations, 0.043 ms ONNX p99, 98.89% 600-Class Vision, $2.18M Replay Savings, 48x Connectome Lift, 741 pp Open Science" width="100%" />
+    <img src="./assets/telemetry_strip_v2.svg" alt="Verified Engineering Metrics: 0.0% Hallucinated Citations, 0.083 ms ONNX p99, 98.89% 600-Class Vision, $2.34M Replay Savings, 48x Connectome Lift, 741 pp Open Science" width="100%" />
   </a>
 </div>
 
@@ -53,7 +53,7 @@
 | System | Domain | Verified Architecture & Quantified Results | Stack |
 | :--- | :--- | :--- | :--- |
 | [**`ClauseSentinel`**](https://github.com/pratyush-n/ClauseSentinel) | **Multi-Agent Legal RAG** | 6-service contract triage platform with parent-child contextual chunking, hybrid `pgvector` + BM25 + RRF, ONNX cross-encoder reranking, Pydantic AI auditing & React HITL UI. Raised **CUAD Recall@1 from 47.2% → 78.7%** (`96.9%` Recall@5, `43 ms` p95) and cut hallucinated citations **25.0% → 0.0%** across **456 clauses**. | `FastAPI` `Pydantic AI` `pgvector` `ONNX` `React` `Docker` |
-| [**`driftshield`**](https://github.com/pratyush-n/driftshield) | **Production Fraud MLOps** | Zero-leakage DuckDB + Polars PIT SQL engine evaluated on **1,000,000 real NeurIPS 2022 BAF applications**. MAPIE conformal 3-way routing cut ECE `0.533 → 0.001` and lifted net savings **`$883K → $2.18M`** (`0.18%` false blocks). 12-week PSI auto-retrain recovered **`+$95K`**; **204 KB ONNX** serving at **`0.043 ms` p99** (`27.7K RPS`) + TreeSHAP. | `LightGBM` `DuckDB` `MAPIE` `ONNX` `FastAPI` `Redis` |
+| [**`driftshield`**](https://github.com/pratyush-n/driftshield) | **Production Fraud MLOps** | Zero-leakage DuckDB + Polars PIT SQL engine evaluated on **1,000,000 real NeurIPS 2022 BAF applications**. MAPIE conformal 3-way routing cut ECE `0.533 → 0.001` and lifted net savings **`$883K → $2.34M`** (`0.18%` false blocks, `+$95K` from 4 drift-triggered retrains); **175 KB ONNX** (`5.36e-7` parity diff) serving at **`0.083 ms` p99** (`22.3K RPS`, `8.6×` faster) + TreeSHAP. | `LightGBM` `DuckDB` `MAPIE` `ONNX` `FastAPI` `Redis` |
 | [**`IISc & KSRSAC GeoAI`**](https://pratyush-n.github.io/#vault) | **Satellite Vision & SAR** | Research at **IISc** & **KSRSAC**: scaled temporal crop-tracking from **100 → 600 classes** (**`98.89%`** accuracy, `−75%` label error via Hungarian matching); joint SLIC + deep segmentation hit **`99%`** land-cover accuracy; fused PlanetScope, Sentinel & NISAR radar across **1,844 scenes**. | `PyTorch` `GDAL` `Rasterio` `NISAR SAR` `OpenCV` |
 | [**`NeuroFly Connectome`**](https://pratyush-n.github.io/#vault) | **Spiking Neural Control** | Extracted a **6,914-neuron, 250,000-synapse** *Drosophila* vision-to-flight connectome reservoir with Dale sign constraints. LIF spiking dynamics + 300+ evolution generations lifted held-out control **`48×`** (`0.12 → 5.75`) over shuffled-wiring controls (`1.62`). | `Python` `NumPy` `LIF SNN` `Reservoir` `Evolution` |
 | [**`Ragandchunk` (`RAGForge`)**](https://github.com/pratyush-n/Ragandchunk) | **Local RAG & GraphRAG** | Zero-API-key local CPU toolkit combining **10 chunkers**, dense + BM25 + ColBERT MaxSim + MMR, NetworkX Knowledge-Graph RAG, agentic self-correction, and a **30-metric eval harness** (**`0.94 MRR`**, **`1.00 Recall@3`**, **`1.00 Faithfulness`**, **42 passing tests**). | `Python` `Qwen2.5` `ChromaDB` `NetworkX` `FastAPI` |
@@ -78,7 +78,7 @@
 ## Engineering Architecture Stack
 
 <div align="center">
-  <img src="./assets/tech_architecture.svg" alt="Engineering Architecture Stack: LLM & Agentic RAG, MLOps & Sub-ms Serving, Computer Vision & GeoAI, Full-Stack & 3D WebGL" width="100%" />
+  <img src="./assets/tech_architecture_v2.svg" alt="Engineering Architecture Stack: LLM & Agentic RAG, MLOps & Sub-ms Serving, Computer Vision & GeoAI, Full-Stack & 3D WebGL" width="100%" />
 </div>
 
 <br/>
