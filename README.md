@@ -78,7 +78,7 @@
 ## Engineering Architecture Stack
 
 <div align="center">
-  <img src="./assets/architecture_stack.svg" alt="Engineering Architecture Stack: LLM & Agentic RAG, MLOps & Sub-ms Serving, Computer Vision & GeoAI, Full-Stack & 3D WebGL" width="100%" />
+  <img src="./assets/tech_architecture.svg" alt="Engineering Architecture Stack: LLM & Agentic RAG, MLOps & Sub-ms Serving, Computer Vision & GeoAI, Full-Stack & 3D WebGL" width="100%" />
 </div>
 
 <br/>
