@@ -120,13 +120,13 @@
     </text>
 
     <!-- CTA Pill inside Banner -->
-    <rect x="52" y="242" width="290" height="44" rx="11" fill="url(#goldLine)"/>
-    <text x="76" y="269" fill="#07090f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">LAUNCH 3D PORTFOLIO  →</text>
+    <rect x="52" y="242" width="192" height="44" rx="11" fill="url(#goldLine)"/>
+    <text x="76" y="269" fill="#07090f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">PORTFOLIO  →</text>
 
-    <rect x="358" y="242" width="236" height="44" rx="11" fill="#0e1422" stroke="#38e8ff" stroke-opacity="0.45" stroke-width="1.2"/>
-    <text x="382" y="269" fill="#38e8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">pratyush-n.github.io</text>
+    <rect x="260" y="242" width="236" height="44" rx="11" fill="#0e1422" stroke="#38e8ff" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="284" y="269" fill="#38e8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">pratyush-n.github.io</text>
 
     <!-- Bottom Micro Metadata -->
-    <text x="52" y="314" fill="#6f788f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2">BENGALURU, INDIA  ·  BLENDER 5.3 + THREE.JS OBSERVATORY  ·  OPEN TO AI / MLOPS ROLES</text>
+    <text x="52" y="314" fill="#6f788f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2">BENGALURU, INDIA  ·  APPLIED AI · MLOPS · COMPUTER VISION</text>
   </g>
 </svg>
