@@ -1,56 +1,90 @@
 <div align="center">
 
-# Pratyush Nandan
+<a href="https://pratyush-n.github.io/">
+  <img src="./assets/hero_banner.svg" alt="Pratyush Nandan — AI Engineer & IISc Research Intern · Interactive 3D Portfolio" width="100%" />
+</a>
 
-### Applied AI, MLOps & Full-Stack Engineer
+<br/><br/>
 
-**Production RAG Systems • Temporal ML & Sub-Millisecond ONNX Serving • Hybrid Retrieval (`pgvector` + BM25 + RRF) • Full-Stack FastAPI, Next.js & TypeScript**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-[Live Observatory](https://pratyush-n.github.io/education-should-be-free/) · [Flagship Systems](#flagship-systems) · [Engineering Focus](#engineering-focus) · [Core Stack](#core-stack)
+<a href="https://pratyush-n.github.io/">
+  <img src="https://img.shields.io/badge/LAUNCH_3D_PORTFOLIO-pratyush--n.github.io-f5a623?style=for-the-badge&logo=threedotjs&logoColor=06070a" alt="Launch 3D Portfolio" />
+</a>
+<a href="https://pratyush-n.github.io/resume/Pratyush_Nandan_AI_Engineer_Resume.pdf">
+  <img src="https://img.shields.io/badge/RESUME_(1--PAGE)-PDF-38e8ff?style=for-the-badge&logo=adobeacrobatreader&logoColor=06070a" alt="1-Page Resume PDF" />
+</a>
+<a href="https://pratyush-n.github.io/resume/Pratyush_Nandan_AI_Engineer_2Page.pdf">
+  <img src="https://img.shields.io/badge/TECHNICAL_CV_(2--PAGE)-PDF-34f5a8?style=for-the-badge&logo=readthedocs&logoColor=06070a" alt="2-Page Technical CV PDF" />
+</a>
+<a href="https://www.linkedin.com/in/pratyush-nandan-aa01122a3">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:pnandan23@outlook.com">
+  <img src="https://img.shields.io/badge/EMAIL-pnandan23@outlook.com-111622?style=for-the-badge&logo=maildotru&logoColor=f5a623" alt="Email" />
+</a>
 
 </div>
 
----
+<br/>
 
-## Engineering Focus
+## Verified Engineering Telemetry
 
-I build **end-to-end applied AI and production ML systems** designed for real-world constraints — strict zero-leakage evaluation, deterministic citation guardrails, low-latency CPU/edge inference, and clean full-stack operator interfaces.
+<div align="center">
+  <a href="https://pratyush-n.github.io/#vault">
+    <img src="./assets/telemetry_strip.svg" alt="Verified Engineering Metrics: 0.0% Hallucinated Citations, 0.043 ms ONNX p99, 98.89% 600-Class Vision, $2.18M Replay Savings, 48x Connectome Lift, 741 pp Open Science" width="100%" />
+  </a>
+</div>
 
-- **Production RAG & Agentic Workflows:** Layout-aware parent-child chunking, hybrid dense (`pgvector`) + sparse (BM25) retrieval with Reciprocal Rank Fusion (RRF), cross-encoder reranking, and deterministic verbatim citation verification.
-- **MLOps, Drift & Sub-Millisecond Serving:** Chronological point-in-time feature pipelines in DuckDB, conformal 3-way risk routing, closed-loop PSI drift monitoring, TreeSHAP explainability, and ONNX Runtime serving.
-- **Full-Stack Delivery:** Async FastAPI + Redis/Celery/ARQ backends, Next.js / React + TypeScript dashboards, PostgreSQL RLS, Three.js WebGL visualizations, and automated CI gates.
+<br/>
 
----
+## Interactive 3D Portfolio Observatory
+
+> **Live at [pratyush-n.github.io](https://pratyush-n.github.io/)** — Built with **Blender 5.3.0** procedural PBR `.glb` sculptures, **React Three Fiber**, **custom GLSL shaders**, a **6-artifact 3D Vault**, an interactive **58-node 3D Skill Constellation**, and an integrated **1-Page / 2-Page Resume Studio**.
+
+<div align="center">
+  <a href="https://pratyush-n.github.io/">
+    <img src="./assets/portfolio_preview.png" alt="Interactive 3D Neural Astrolabe Portfolio Preview" width="100%" />
+  </a>
+</div>
+
+<br/>
 
 ## Flagship Systems
 
-| Project | Domain | Architecture & Quantified Engineering Highlights | Stack |
+| System | Domain | Verified Architecture & Quantified Results | Stack |
 | :--- | :--- | :--- | :--- |
-| [**`ClauseSentinel`**](https://github.com/pratyush-n/ClauseSentinel) | **Legal & Security AI Agent** | Autonomous vendor contract triage with layout-aware parent-child RAG, hybrid `pgvector` + BM25 + RRF, cross-encoder reranking, Pydantic AI multi-agent auditing, deterministic verbatim citation guardrail, and React HITL workspace. | `Python` `FastAPI` `Pydantic AI` `pgvector` `React` `Docker` |
-| [**`driftshield`**](https://github.com/pratyush-n/driftshield) | **Production MLOps & Fraud ML** | Temporal fraud decisioning benchmarked on **1,000,000 real NeurIPS 2022 BAF applications**: zero-leakage DuckDB PIT SQL (`1 PRECEDING`), Conformal 3-Way Triage (**$2.34M saved**), 12-week closed-loop PSI auto-retrain, and **`0.083 ms` p99 ONNX CPU serving** + TreeSHAP + Prometheus. | `Python` `DuckDB` `ONNX` `LightGBM` `FastAPI` `Redis` |
-| [**`education-should-be-free`**](https://github.com/pratyush-n/education-should-be-free) | **Open Science & WebGL** | Free Zero-to-PhD Mathematics (**36 ch., 334p PDF**) & Physics (**63 ch., 407p PDF**) encyclopedias with **23,603 CI-validated KaTeX expressions**, a live 3D WebGL Observatory, and 16 interactive browser labs ([live site](https://pratyush-n.github.io/education-should-be-free/)). | `JavaScript` `Three.js` `KaTeX` `Python` `GitHub Pages` |
-| [**`Ragandchunk`**](https://github.com/pratyush-n/Ragandchunk) | **RAG Research & Benchmarking** | Modular RAG experimentation suite with 10 chunking strategies, hybrid dense/sparse retrieval, GraphRAG & temporal graph modules, non-circular gold-corpus evaluation, and FastAPI + Streamlit interfaces. | `Python` `FastAPI` `Chroma` `Streamlit` `Pytest` |
-| [**`krishi-sathi`**](https://github.com/pratyush-n/krishi-sathi) | **Geospatial & Edge AgriTech** | AMD Pervasive AI Contest platform pairing Sentinel-2 STAC imagery & Open-Meteo weather with soil moisture, pest anomaly, and yield models, PyTorch-to-ONNX export targeting Ryzen AI NPU, 5-language farmer nudges, and a Three.js 3D globe. | `Python` `Flask` `ONNX` `Three.js` `Leaflet` `SQLite` |
-| [**`resume-evidence-api`**](https://github.com/pratyush-n/resume-evidence-api) | **Async Backend & Workers** | Deterministic evidence-linked skill matcher with immutable analysis snapshots, SQLite WAL persistence, boundary-aware aliasing, Celery + Redis workers, and full Pytest CI. | `Python` `FastAPI` `Celery` `Redis` `SQLite` `Docker` |
-| [**`75_hard`**](https://github.com/pratyush-n/75_hard) | **Full-Stack Web App** | Public 75-day accountability scoreboard and proof gallery backed by Next.js 14 App Router, server-verified Supabase Auth, Postgres RLS, and browser-side 1600px image optimization. | `Next.js 14` `TypeScript` `Tailwind` `Supabase` |
+| [**`ClauseSentinel`**](https://github.com/pratyush-n/ClauseSentinel) | **Multi-Agent Legal RAG** | 6-service contract triage platform with parent-child contextual chunking, hybrid `pgvector` + BM25 + RRF, ONNX cross-encoder reranking, Pydantic AI auditing & React HITL UI. Raised **CUAD Recall@1 from 47.2% → 78.7%** (`96.9%` Recall@5, `43 ms` p95) and cut hallucinated citations **25.0% → 0.0%** across **456 clauses**. | `FastAPI` `Pydantic AI` `pgvector` `ONNX` `React` `Docker` |
+| [**`driftshield`**](https://github.com/pratyush-n/driftshield) | **Production Fraud MLOps** | Zero-leakage DuckDB + Polars PIT SQL engine evaluated on **1,000,000 real NeurIPS 2022 BAF applications**. MAPIE conformal 3-way routing cut ECE `0.533 → 0.001` and lifted net savings **`$883K → $2.18M`** (`0.18%` false blocks). 12-week PSI auto-retrain recovered **`+$95K`**; **204 KB ONNX** serving at **`0.043 ms` p99** (`27.7K RPS`) + TreeSHAP. | `LightGBM` `DuckDB` `MAPIE` `ONNX` `FastAPI` `Redis` |
+| [**`IISc & KSRSAC GeoAI`**](https://pratyush-n.github.io/#vault) | **Satellite Vision & SAR** | Research at **IISc** & **KSRSAC**: scaled temporal crop-tracking from **100 → 600 classes** (**`98.89%`** accuracy, `−75%` label error via Hungarian matching); joint SLIC + deep segmentation hit **`99%`** land-cover accuracy; fused PlanetScope, Sentinel & NISAR radar across **1,844 scenes**. | `PyTorch` `GDAL` `Rasterio` `NISAR SAR` `OpenCV` |
+| [**`NeuroFly Connectome`**](https://pratyush-n.github.io/#vault) | **Spiking Neural Control** | Extracted a **6,914-neuron, 250,000-synapse** *Drosophila* vision-to-flight connectome reservoir with Dale sign constraints. LIF spiking dynamics + 300+ evolution generations lifted held-out control **`48×`** (`0.12 → 5.75`) over shuffled-wiring controls (`1.62`). | `Python` `NumPy` `LIF SNN` `Reservoir` `Evolution` |
+| [**`Ragandchunk` (`RAGForge`)**](https://github.com/pratyush-n/Ragandchunk) | **Local RAG & GraphRAG** | Zero-API-key local CPU toolkit combining **10 chunkers**, dense + BM25 + ColBERT MaxSim + MMR, NetworkX Knowledge-Graph RAG, agentic self-correction, and a **30-metric eval harness** (**`0.94 MRR`**, **`1.00 Recall@3`**, **`1.00 Faithfulness`**, **42 passing tests**). | `Python` `Qwen2.5` `ChromaDB` `NetworkX` `FastAPI` |
+| [**`education-should-be-free`**](https://github.com/pratyush-n/education-should-be-free) | **Open Science & WebGL** | Zero-to-PhD Mathematics (**36 ch., 334p PDF**) & Physics (**63 ch., 407p PDF**) encyclopedias with **23,603 CI-validated KaTeX equations**, a live 3D WebGL Observatory, and **16 interactive labs** ([launch live](https://pratyush-n.github.io/education-should-be-free/)). | `Three.js` `WebGL` `KaTeX` `LaTeX` `Python` |
+| [**`krishi-sathi`**](https://github.com/pratyush-n/krishi-sathi) | **Edge AgriTech AI** | AMD Pervasive AI Contest platform pairing Sentinel-2 STAC imagery & Open-Meteo weather with PyTorch-to-ONNX models targeting Ryzen AI NPU, 5-language farmer nudges, and a Three.js 3D globe. | `Python` `Flask` `ONNX` `Three.js` `Leaflet` |
+| [**`pratyush-n.github.io`**](https://github.com/pratyush-n/pratyush-n.github.io) | **3D WebGL Portfolio** | Interactive spatial portfolio powered by Blender 5.3 procedural `.glb` sculptures, React Three Fiber, custom GLSL shaders, interactive evidence lightbox, and `⌘K` mission-control palette ([live site](https://pratyush-n.github.io/)). | `Blender 5.3` `Three.js` `React` `TypeScript` `GLSL` |
+| [**`resume-evidence-api`**](https://github.com/pratyush-n/resume-evidence-api) & [**`75_hard`**](https://github.com/pratyush-n/75_hard) | **Async & Full-Stack** | Deterministic evidence-linked skill matcher (FastAPI + Celery + Redis + SQLite WAL) and a public 75-day accountability proof gallery ([live app](https://75hard-psi.vercel.app)) with Next.js 14 & Supabase RLS. | `FastAPI` `Celery` `Next.js 14` `TypeScript` `Supabase` |
 
----
+<br/>
 
-## Core Stack
+## Research Experience & Honors
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | Python, TypeScript, JavaScript, SQL |
-| **Applied AI & ML** | Pydantic AI, ONNX Runtime, LightGBM, XGBoost, CatBoost, scikit-learn, TreeSHAP, MAPIE / Conformal Prediction, Sentence-Transformers |
-| **Data & Retrieval** | PostgreSQL (`pgvector` + `tsvector` FTS), DuckDB, SQLite (WAL), Redis, Chroma |
-| **Backend & Ops** | FastAPI, Flask, Celery, ARQ, Docker & Docker Compose, Prometheus, GitHub Actions CI |
-| **Frontend & Viz** | React, Next.js (App Router), Tailwind CSS, Three.js (WebGL), Leaflet, Chart.js |
+- **Research Intern — AI, Computer Vision & Remote Sensing · Indian Institute of Science (IISc)** *(May 2025 – Present)*  
+  600-class temporal crop vision (`98.89%`), Hungarian label association (`−75%` error), multi-sensor soil moisture (`80%`), NISAR+optical tree height (`75%`), crop disease (`95%`), and 44-class hierarchical land-cover (`85.2%` across 220 GeoTIFFs).
+- **Project Intern — Computer Vision & Geospatial AI · KSRSAC (IISc Collaboration)** *(Sep 2025 – Dec 2025)*  
+  Object-aware SLIC K-Means + deep semantic segmentation pipeline achieving **`99%`** land-cover accuracy with sharp urban and agricultural boundaries.
+- **1st Prize — ANVESHANA 2025:** **ANNADHATHA** autonomous YOLO + vision-language agent + ESP32 waste-to-bioproducts robotics system (`95%` faster sorting, `98%` repeatability).
+- **Top 10 of 170 Teams — SmashHack 2024:** **CYBERSHIELD** automated text & image PII detection Chrome extension (`+30%` precision over rule-based baseline).
+
+<br/>
+
+## Engineering Architecture Stack
+
+<div align="center">
+  <img src="./assets/architecture_stack.svg" alt="Engineering Architecture Stack: LLM & Agentic RAG, MLOps & Sub-ms Serving, Computer Vision & GeoAI, Full-Stack & 3D WebGL" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+
+**[Explore the Live 3D Portfolio →](https://pratyush-n.github.io/)** &nbsp;·&nbsp; **[Download 1-Page Resume](https://pratyush-n.github.io/resume/Pratyush_Nandan_AI_Engineer_Resume.pdf)** &nbsp;·&nbsp; **[Download 2-Page CV](https://pratyush-n.github.io/resume/Pratyush_Nandan_AI_Engineer_2Page.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/pratyush-nandan-aa01122a3)**
+
+</div>
