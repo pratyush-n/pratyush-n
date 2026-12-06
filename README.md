@@ -23,13 +23,14 @@
 
 <br/>
 
-## Verified Engineering Telemetry
+## About Me
 
-<div align="center">
-  <a href="https://pratyush-n.github.io/#vault">
-    <img src="./assets/telemetry_strip_v2.svg" alt="Verified Engineering Metrics: 0.0% Hallucinated Citations, 0.083 ms ONNX p99, 98.89% 600-Class Vision, $2.34M Replay Savings, 48x Connectome Lift, 741 pp Open Science" width="100%" />
-  </a>
-</div>
+I'm an **AI Engineer** and **Research Intern at the Indian Institute of Science (IISc)** focused on building reliable applied AI, production ML, and computer vision systems from research prototype to deployment.
+
+- **Applied LLM & Agentic Systems:** Layout-aware RAG, hybrid vector + BM25 retrieval with cross-encoder reranking, Knowledge-Graph RAG, deterministic citation guardrails, and quantized local inference.
+- **Production ML & MLOps:** Point-in-time feature pipelines, conformal risk routing, drift monitoring, explainability, and low-latency ONNX serving.
+- **Computer Vision & Geospatial AI:** Multi-sensor satellite imagery fusion (PlanetScope, Sentinel, NISAR radar), object-aware segmentation, and bio-inspired spiking neural controllers.
+- **Full-Stack Delivery:** Async FastAPI & Redis backends, React / Next.js + TypeScript interfaces, Dockerized services, and WebGL visualizations.
 
 <br/>
 
